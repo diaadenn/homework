@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>diaadenn</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="main-title">Властивості CSS для роботи з текстом, кольором і тінями</h1>
+        <p class="main-subtitle">Практичний довідник з візуалізацією кожного значення</p>
+    </header>
+    <main class="container">       
+        <section class="card">
+            <h2 class="card-title">Властивості CSS для тексту</h2>       
+            <div class="demo-item">
+                <span class="property-tag">color</span>
+                <p class="desc">Задає колір тексту.</p>
+                <p class="text-purple">Це речення буде фіолетовим </p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">font-family</span>
+                <p class="desc">Визначає шрифт для тексту. Список шрифтів задається через кому: перший доступний шрифт використовується.</p>
+                <p class="text-courier">Це речення буде Courier New, або Courier, якщо Courier New недоступний.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">font-size</span>
+                <p class="desc">Задає розмір шрифту. Може бути в пікселях (px), відносних одиницях (rem, %) або абсолютних величинах.</p>
+                <p class="text-24px">Це речення буде розміром 24px.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">font-weight</span>
+                <p class="desc">Контролює товщину шрифту. Можливі значення:</p>
+                <p class="weight-normal"><strong>normal або 400:</strong> звичайний текст. Це речення буде нормальної товщини.</p>
+                <p class="weight-bold"><strong>bold або 700:</strong> жирний текст. Це речення буде жирним.</p>       
+                <div class="nested-box">
+                    <p class="parent-weight">Батьківський елемент (Font-weight: 500)
+                        <span class="weight-lighter">lighter: тонший шрифт порівняно з батьківським елементом.</span>
+                        <span class="weight-bolder">bolder: товщий шрифт порівняно з батьківським елементом.</span>
+                    </p>
+                </div>
+                <p class="desc-sub">Числові значення: від 100 (тонкий) до 900 (дуже жирний):</p>
+                <p class="w-100">Це речення буде мати значення font-weight: 100.</p>
+                <p class="w-200">Це речення буде мати значення font-weight: 200.</p>
+                <p class="w-300">Це речення буде мати значення font-weight: 300.</p>
+                <p class="w-400">Це речення буде мати значення font-weight: 400.</p>
+                <p class="w-500">Це речення буде мати значення font-weight: 500.</p>
+                <p class="w-600">Це речення буде мати значення font-weight: 600.</p>
+                <p class="w-700">Це речення буде мати значення font-weight: 700.</p>
+                <p class="w-800">Це речення буде мати значення font-weight: 800.</p>
+                <p class="w-900">Це речення буде мати значення font-weight: 900.</p>
+            </div>
+        </section>
+        <section class="card">
+            <h2 class="card-title">Інші важливі властивості для тексту</h2>
+            <div class="demo-item">
+                <span class="property-tag">font-style</span>
+                <p class="desc">Задає стиль шрифту, наприклад, курсив.</p>
+                <p class="style-normal">normal: звичайний текст без стилю.</p>
+                <p class="style-italic">italic: курсив.</p>
+                <p class="style-oblique">oblique: похилий текст, подібний до курсива.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">line-height</span>
+                <p class="desc">Визначає висоту рядка. Може бути числове значення (1.5), відсотки (150%) або фіксовані одиниці (px).</p>
+                <p class="lh-demo">Це речення матиме міжрядковий інтервал 25px. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Absolute dynamic text spacing demonstration.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">letter-spacing</span>
+                <p class="desc">Задає відстань між літерами.</p>
+                <p class="ls-positive">Позитивне значення (2px): збільшує відстань між літерами.</p>
+                <p class="ls-negative">Негативне значення (-1px): зменшує відстань між літерами.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">text-align</span>
+                <p class="desc">Вирівнює текст всередині блочного елемента.</p>
+                <p class="align-left">left: вирівнює текст по лівому краю (за замовчуванням для ліво-направлених мов).</p>
+                <p class="align-right">right: вирівнює текст по правому краю.</p>
+                <p class="align-center">center: вирівнює текст по центру.</p>
+                <p class="align-justify">justify: вирівнює текст по обидва боки, додаючи пробіли між словами для вирівнювання рядків. Додатковий текст для демонстрації повного заповнення рядка у ширину.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">text-decoration</span>
+                <p class="desc">Додає до тексту підкреслення, накреслення зверху або перекреслення.</p>
+                <p class="decor-underline">underline: підкреслює текст.</p>
+                <p class="decor-overline">overline: додає лінію над текстом.</p>
+                <p class="decor-through">line-through: перекреслює текст.</p>
+                <p class="decor-none">none: видаляє будь-які стилі.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">text-transform</span>
+                <p class="desc">Змінює регістр тексту.</p>
+                <p class="trans-upper">uppercase: переводит весь текст у верхній регістр (великі літери).</p>
+                <p class="trans-lower">lowercase: ПЕРЕВОДИТЬ ВЕСЬ ТЕКСТ У НИЖНІЙ РЕГІСТР (МАЛІ ЛІТЕРИ).</p>
+                <p class="trans-cap">capitalize: робить перші літери кожного слова великими.</p>
+                <p class="trans-none">none: залишає текст без змін.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">text-indent</span>
+                <p class="desc">Задає відступ для першого рядка тексту в елементі.</p>
+                <p class="indent-demo">Це речення матиме відступ для першого рядка. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Побудова абзацного відступу.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">word-spacing</span>
+                <p class="desc">Контролює відстань між словами.</p>
+                <p class="ws-positive">Це речення матиме відстань між словами 20px.</p>
+                <p class="ws-negative">Це речення матиме відстань між словами -3px.</p>
+            </div>
+        </section>
+        <section class="card">
+            <h2 class="card-title">Призначення кольорів у CSS</h2>
+            <div class="demo-item">
+                <span class="property-tag">Ключові слова</span>
+                <p class="desc">CSS підтримує стандартні назви кольорів, такі як red, blue, green, black тощо.</p>
+                <p class="color-kw">Це речення буде синім.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">Шістнадцятковий формат (HEX)</span>
+                <p class="desc">HEX-код складається з шести символів, які представляють червоний, зелений і синій канали кольору (RGB). Наприклад, #FF5733.</p>
+                <p class="color-hex">Це речення буде помаранчевим.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">Формат RGB і RGBA</span>
+                <p class="desc">Формат RGB задає колір через значення червоного, зеленого і синього каналів у діапазоні від 0 до 255. RGBA додає прозорість через четвертий параметр (альфа-канал).</p>
+                <p class="color-rgba">Це речення буде напівпрозорим червоним.</p>
+            </div>
+            <div class="demo-item">
+                <span class="property-tag">HSL та HSLA</span>
+                <p class="desc">HSL використовує три параметри для задання кольору: тон (hue), насиченість (saturation) і яскравість (lightness). HSLA додає прозорість.</p>
+                <p class="color-hsla">Це речення буде яскраво-зеленим.</p>
+            </div>
+        </section>
+        <section class="card">
+            <h2 class="card-title">Тіні в CSS (text-shadow)</h2>
+            <p class="desc">Задає тінь для тексту. Синтаксис: <code>text-shadow: горизонтальне_зміщення вертикальне_зміщення розмиття колір;</code></p>   
+            <div class="quote-box shadow-q1">
+                <p class="quote-text">«А сьогодні в завтрашній день не всі можуть дивитися. Вірніше, дивитися можуть не тільки всі — мало хто може це робити.»</p>
+                <p class="quote-author">Цитата Віталія Кличка</p>
+            </div>
+            <div class="quote-box shadow-q2">
+                <p class="quote-text">«Маємо те, що маємо.»</p>
+                <p class="quote-author">Цитата Леоніда Кравчука</p>
+            </div>
+            <div class="quote-box shadow-q3">
+                <p class="quote-text">«Текст трохи по-дебільному написаний...»</p>
+                <p class="quote-author">Цитата Михайла Добкіна</p>
+            </div>
+        </section>
+        <section class="card">
+            <h2 class="card-title">Корисні ресурси та інструменти для роботи з кольорами і тінями</h2>  
+            <div class="resources-grid">
+                <div class="resource-group">
+                    <h3>Підбір кольорів</h3>
+                    <ul>
+                        <li><a href="https://color.adobe.com" target="_blank">Adobe Color</a></li>
+                        <li><a href="https://coolors.co" target="_blank">Coolors</a></li>
+                        <li><a href="https://paletton.com" target="_blank">Paletton</a></li>
+                        <li><a href="https://materialpalette.com" target="_blank">Material Palette</a></li>
+                    </ul>
+                </div>               
+                <div class="resource-group">
+                    <h3>Робота з тінями</h3>
+                    <ul>
+                        <li><a href="#" target="_blank">CSS Shadow Generator</a></li>
+                        <li><a href="#" target="_blank">Text Shadow Generator</a></li>
+                    </ul>
+                </div>
+                <div class="resource-group">
+                    <h3>Експерименти з кольором</h3>
+                    <ul>
+                        <li><a href="https://htmlcolorcodes.com" target="_blank">Hex Color Codes</a></li>
+                        <li><a href="https://www.0to255.com" target="_blank">0to255</a></li>
+                    </ul>
+                </div>
+                <div class="resource-group">
+                    <h3>Генератори градієнтів</h3>
+                    <ul>
+                        <li><a href="https://cssgradient.io" target="_blank">CSS Gradient Generator</a></li>
+                        <li><a href="https://gradienthunt.com" target="_blank">Gradient Hunt</a></li>
+                        <li><a href="https://bgjar.com" target="_blank">BGJar</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="green-card">
+                <h1 class="green">Grown <span class="green-text">by Nature</span></h1>
+                <p class="green-desc">We grow our crops naturally. We are a fast-growing agricultural technology company passionate about ensuring food security. We leverage our technology to improve productivity & sales to promote food security for you and your family.</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>© Lesson 04 2026 diaadenn</p>
+    </footer>
+</body>
+</html>
